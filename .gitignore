@@ -1,0 +1,15 @@
+# Node modules folder
+node_modules/
+
+# WhatsApp session files
+session/
+
+# QR code image
+qr.png
+
+# Environment variables
+.env
+
+# Logs or temp files
+logs/
+*.log

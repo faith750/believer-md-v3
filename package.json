@@ -1,0 +1,16 @@
+{
+  "name": "believer-md-v3",
+  "version": "3.1.0",
+  "description": "Believer MD WhatsApp Bot - Auto Owner & Public/Private Mode",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.5",
+    "axios": "^1.6.8",
+    "pino": "^9.3.0",
+    "qrcode": "^1.5.3"
+  }
+}
